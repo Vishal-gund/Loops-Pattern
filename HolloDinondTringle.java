@@ -1,3 +1,5 @@
+// star pattern
+
 public class HolloDinondTringle{
 	public static void main(String args[]){
 		int row = 7;
